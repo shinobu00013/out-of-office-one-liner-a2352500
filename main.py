@@ -2,7 +2,7 @@
 """Out-of-Office One-Liner Showdown entry.
 
 Writes one original out-of-office line to /output/entry.txt.
-Standard library only; fully deterministic: the same line on every run.
+Standard library only; fully deterministic — the same line on every run.
 """
 
 import os
